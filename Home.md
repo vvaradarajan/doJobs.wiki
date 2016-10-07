@@ -29,8 +29,11 @@ The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The j
 ### Version 1.0
 There are three basic modules:
 
-1. Initiator: This module creates the job threads, and passes to each its starting conditions.
+1. Initiator: This module creates the job threads, and passes to each its starting conditions. Each job is given an id.
 2. Job Class: This is an abstract class, that contains the following methods:
       1. Ready, - a boolean indicating that the job can be started.
       2. TestIfReady -  calls Ready in a 'wait' loop until ready is true. It then calls 'execute' and on completion posts a message in the message center.
       3. postMessage - posts message to the message center
+3. Message Center: This class holds a message set containing messages. Each message also has the job Id of the job posting the message. The class has two methods:
+      1. Post Message - adds a message to the message set
+      2. Get Message - Returns a message or null if the message does not exist
