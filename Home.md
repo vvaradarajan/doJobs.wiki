@@ -7,23 +7,20 @@ One of the paradigms used is to be as 'un-coordinated' as possible. In this mann
 ## Algorithm
 ### preamble
 Let a,b,c,d,e be five jobs to be exected. Define the Starting conditions for each job (synonym to predecessor, pre-condition etc) as completion of other jobs. In this case the following example is chosen:<br/>
-a => {c,d,e}  - i.e. Job a can be started if c,d,e are complete.
-b => {c,d,e}
-
-c => {d,e}
-
-d =>{}
-
-e =>{}
+a => {c,d,e}  - i.e. Job a can be started if c,d,e are complete.<br/>
+b => {c,d,e}<br/>
+c => {d,e}<br/>
+d =>{}<br/>
+e =>{}<br/>
 
 The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The jobs in each set are executed in parallel.
 
 ### Details
 1. Each job is defined as \:
-  * Starting Conditions (The set of messages that this job looks for before starting - such as other jobs completing)
+  a. Starting Conditions (The set of messages that this job looks for before starting - such as other jobs completing)
       1. There must be at least one starting condition. The default is 'start'.
-  * Job execution
-  * Post messages at during job execution.
+  b. Job execution
+  c. Post messages at during job execution.
       1. There must be at least one message posted. The default is 'complete'.
 
 2. Jobs start execution in their own thread space once their starting conditions are satisfied.
