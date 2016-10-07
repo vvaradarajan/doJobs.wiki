@@ -27,7 +27,8 @@ The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The j
 
 ## Implementation
 ### Version 1.0
-There are three basic modules:<br/>
+There are three basic modules:
+
 1. Initiator: This module creates the job threads, and passes to each its starting conditions.
 2. Job Class: This is an abstract class, that contains the following methods:
       1. Ready, - a boolean indicating that the job can be started.
