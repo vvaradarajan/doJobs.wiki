@@ -17,10 +17,10 @@ The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The j
 
 ### Details
 1. Each job is defined as \:
-  a. Starting Conditions (The set of messages that this job looks for before starting - such as other jobs completing)
+  * Starting Conditions (The set of messages that this job looks for before starting - such as other jobs completing)
       1. There must be at least one starting condition. The default is 'start'.
-  b. Job execution
-  c. Post messages at during job execution.
+  * Job execution
+  * Post messages at during job execution.
       1. There must be at least one message posted. The default is 'complete'.
 
 2. Jobs start execution in their own thread space once their starting conditions are satisfied.
