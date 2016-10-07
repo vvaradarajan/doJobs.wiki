@@ -7,10 +7,15 @@ One of the paradigms used is to be as 'un-coordinated' as possible. In this mann
 ## Algorithm
 ### preamble
 Let a,b,c,d,e be five jobs to be exected. Define the Starting conditions for each job (synonym to predecessor, pre-condition etc) as completion of other jobs. In this case the following example is chosen:
+
 a => {c,d,e}  - i.e. Job a can be started if c,d,e are complete.
+
 b => {c,d,e}
+
 c => {d,e}
+
 d =>{}
+
 e =>{}
 
 The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The jobs in each set are executed in parallel.
