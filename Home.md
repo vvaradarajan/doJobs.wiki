@@ -1,11 +1,11 @@
-=doJobs=
-==Overview==
+# doJobs
+## Overview
 Doing jobs in parallel is the problem attacked in this project.
 The approach is provide each job with sufficient intelligence on when to start and signal when it is complete. Using this simple approach, each job is implemented in a separate thread which simply waits until its start conditions are met, starts and signals the finish.
 One of the paradigms used is to be as 'un-coordinated' as possible. In this manner the code is simplified in that the processing and code is within each job itself.
 
-==Algorithm==
-===preamble===
+## Algorithm
+### preamble
 Let a,b,c,d,e be five jobs to be exected. Define the Starting conditions for each job (synonym to predecessor, pre-condition etc) as completion of other jobs. In this case the following example is chosen:
 a => {c,d,e}  - i.e. Job a can be started if c,d,e are complete.
 b => {c,d,e}
@@ -15,7 +15,7 @@ e =>{}
 
 The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The jobs in each set are executed in parallel.
 
-===Details===
+### Details
 1. Each job is defined as \:
   a. Starting Conditions (The set of messages that this job looks for before starting - such as other jobs completing)
       1. There must be at least one starting condition. The default is 'start'.
@@ -27,8 +27,8 @@ The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The j
 
 3. There exists a message center, where jobs look for messages at some interval
 
-==Implementation==
-===Version 1.0===
+##Implementation
+### Version 1.0
 The implementation is:
 There are three basic modules:
 1. Initiator: This module creates the job threads, and passes to each its starting conditions.
