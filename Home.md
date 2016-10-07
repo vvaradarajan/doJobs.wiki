@@ -24,6 +24,7 @@ The obvious solution to parallel execution here is: {d,e} => {c} => {a,b}. The j
       1. There must be at least one message posted. The default is 'complete'.
 2. Jobs start execution in their own thread space once their starting conditions are satisfied.
 3. There exists a message center, where jobs look for messages at some interval
+
 ## Implementation
 ### Version 1.0
 There are three basic modules:<br/>
