@@ -45,7 +45,5 @@ The setup for jobs is:
 
 1. Read a text file which contains job info with one job per line.
 2. The line format is:
-
 	a. jobId:jobClass:{json string}
-
 3. The file is read, and each job is started with the json string and the Message broker as parameters
