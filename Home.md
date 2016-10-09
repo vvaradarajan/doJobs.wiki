@@ -41,9 +41,9 @@ There are three basic modules:
 ### Initiator
 This module contains the main procedure that is executed on startup. It sets up the jobs and the Message broker modules.
 
-The setup for jobs is:
+The setup for jobs is:  
 
 1. Read a text file which contains job info with one job per line.
-2. The line format is:
-	a. jobId:jobClass:{json string}
+2. The line format is:  
+		a. jobId:jobClass:{json string}  
 3. The file is read, and each job is started with the json string and the Message broker as parameters
