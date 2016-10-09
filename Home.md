@@ -37,3 +37,12 @@ There are three basic modules:
 3. Message Center: This class holds a message set containing messages. Each message also has the job Id of the job posting the message. The class has two methods:
       1. Post Message - adds a message to the message set
       2. Get Message - Returns a message or null if the message does not exist
+
+### Initiator
+This module contains the main procedure that is executed on startup. It sets up the jobs and the Message broker modules.
+
+The setup for jobs is:
+1. Read a text file which contains job info with one job per line.
+2. The line format is:
+	a. jobId:jobClass:{json string}
+3. The file is read, and each job is started with the json string and the Message broker as parameters
