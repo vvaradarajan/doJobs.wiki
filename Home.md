@@ -42,6 +42,7 @@ There are three basic modules:
 This module contains the main procedure that is executed on startup. It sets up the jobs and the Message broker modules.
 
 The setup for jobs is:
+
 1. Read a text file which contains job info with one job per line.
 2. The line format is:
 	a. jobId:jobClass:{json string}
