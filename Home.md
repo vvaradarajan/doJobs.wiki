@@ -36,7 +36,7 @@ There are three basic modules:
       3. postMessage - posts message to the message center
 3. Message Center: This class holds a message set containing messages. Each message also has the job Id of the job posting the message. The class has two methods:
       1. Post Message - adds a message to the message set
-      2. Get Message - Returns a message or null if the message does not exist
+      2. Is Message Posted - Returns true if a specified message has been posted to the Message Center.
 
 ### Initiator
 This module contains the main procedure that is executed on startup. It sets up the jobs and the Message broker modules.
