@@ -51,6 +51,6 @@ The setup for jobs is:
 ##Appendix I
 ### Steps to deploy(for now):
 1. Clone repository into Eclipse (File->import from Git ..)
-2. Build (maven build of the pom file)
-  a. Two artifacts in the target directory (lib directory and doJobs-1.0.jar) should be copied to directory on the deployment machine.
-  b. In that directory 'java -jar doJobs-1.0.jar'. This starts the job
+2. Build (maven build of the pom file):
+          a. Two artifacts in the target directory (lib directory and doJobs-1.0.jar) should be copied to directory on the deployment machine.
+          b. In that directory 'java -jar doJobs-1.0.jar'. This starts the job
