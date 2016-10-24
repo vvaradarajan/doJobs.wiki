@@ -47,3 +47,10 @@ The setup for jobs is:
 2. The line format is:  
 		a. jobId:jobClass:{json string}  
 3. The file is read, and each job is started with the json string and the Message broker as parameters
+
+##Appendix I
+### Steps to deploy(for now):
+1. Clone repository into Eclipse (File->import from Git ..)
+2. Build (maven build of the pom file)
+  a. Two artifacts in the target directory (lib directory and doJobs-1.0.jar) should be copied to directory on the deployment machine.
+  b. In that directory 'java -jar doJobs-1.0.jar'. This starts the job
