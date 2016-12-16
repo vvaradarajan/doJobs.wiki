@@ -1,6 +1,6 @@
 # doJobs
 ## Overview
-Doing jobs in parallel is the problem attacked in this project.
+This project is an approach to doing jobs concurrently.
 The approach is provide each job with sufficient intelligence on when to start and signal when it is complete. Using this simple approach, each job is implemented in a separate thread which simply waits until its start conditions are met, starts and signals the finish.
 One of the paradigms used is to be as 'un-coordinated' as possible. In this manner the code is simplified in that the processing and code is within each job itself.
 
@@ -43,9 +43,9 @@ This module contains the main procedure that is executed on startup. It sets up 
 
 The setup for jobs is:  
 
-1. Read a text file which contains job info with one job per line.
+1. Read a text file(or databasse) which contains job info with one job per line.
 2. The line format is:  
-		a. jobId:jobClass:{json string}  
+		a. jobId:jobClass:{json string, which also contains the pre-requisite jobs or job workflow}  
 3. The file is read, and each job is started with the json string and the Message broker as parameters
 
 ##Appendix I
